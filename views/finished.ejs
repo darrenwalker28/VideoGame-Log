@@ -1,0 +1,33 @@
+<%- include("partials/header") %>
+
+        <h1><%= pageTitle %></h1>
+
+        <p>
+            Total Completed Games:
+            <strong><%= completed.length %></strong>
+        </p>
+
+        <div class="completed-grid">
+
+            <% completed.forEach((game) => { %>
+            
+                <section class="completed-game">
+                    <img
+                        src="<%= game.image %>"
+                        alt="<%= game.title %>"
+                    >
+
+                    <h2><%= game.title %></h2>
+
+                    <p class="title">
+                        <%= game.releaseYear %>
+                    </p>
+
+                    <p><%= game.developer %></p>
+
+                </section>
+            
+            <% }); %>
+        </div>
+
+<%- include("partials/footer") %>

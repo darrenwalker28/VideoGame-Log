@@ -1,0 +1,64 @@
+<%- include("partials/header") %>
+
+<section>
+    
+    <h1><%= pageTitle %></h1>
+
+    <p><%= projectMessage %></p>
+                        
+    <form action="/game-review" method="POST">
+        <p>
+            <label for="game">Game Title</label><br>
+            <input type="text"
+                id="game"
+                name="game"
+                required>
+        </p>
+                        
+        <p>
+            <label for="rating">
+                Rating
+            </label><br>
+                            
+            <select id="rating"
+                name="rating"
+                required>
+                <option value="">
+                    Select a rating
+                </option>
+                <option value="1 Star">
+                    1 Star
+                </option>
+                <option value="2 Stars">
+                    2 Stars
+                </option>
+                <option value="3 Stars">
+                    3 Stars
+                </option>
+                <option value="4 Stars">
+                    4 Stars
+                </option>
+                <option value="5 Stars">
+                    5 Stars
+                </option>
+            </select>
+        </p>
+                        
+        <p>
+            <label for="review">
+                Your Review
+            </label><br>
+                            
+            <textarea id="review"
+                name="review"
+                rows="5"
+                required></textarea>
+        </p>
+                        
+        <button type="submit">
+            Submit Review
+        </button>
+    </form>
+</section>
+
+<%- include("partials/footer") %>

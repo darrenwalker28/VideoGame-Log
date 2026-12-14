@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title><%= pageTitle %> | Video Game Log</title>
+
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Video Game Log</h1>
+
+        <p>All your games in one place.™</p>
+
+        <% if (typeof announcement !== "undefined") { %>
+            <p class="announcement">
+                <%= announcement %>
+            </p>
+        <% } %>
+
+        <section class="nav-links">
+            <nav aria-label="Main navigation">
+                <a 
+                    href="/"
+                    class="<%= typeof activePage !== 'undefined' && activePage === 'home' ? 'active' : '' %>"
+                >Home</a>
+                
+                <a
+                    href="/about"
+                    class="<%= typeof activePage !== 'undefined' && activePage === 'about' ? 'active' : '' %>"
+                >About</a>
+
+                <a
+                    href="/finished"
+                    class="<%= typeof activePage !== 'undefined' && activePage === 'finished' ? 'active' : '' %>"
+                >Completed</a>
+
+                <a
+                    href="/game-review"
+                    class="<%= typeof activePage !== 'undefined' && activePage === 'game-review' ? 'active' : '' %>"
+                >Reviews</a>
+            </nav>
+        </section>
+    </header>
+
+    <main>
