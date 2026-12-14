@@ -24,7 +24,7 @@ app.use(express.static("public"));
 
 function headerAnnouncement(req, res, next) {
     res.locals.announcement =
-        "The Game Awards 2026 are coming up! Vote by December 9th!";
+        "Officially Launched! Now available to the public.";
 
     next();
 }
